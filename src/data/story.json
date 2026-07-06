@@ -1,0 +1,72 @@
+{
+  "intro": {
+    "kicker": "The World of Solo Leveling",
+    "heading": "Ten years ago, the Gates opened.",
+    "body": "A decade ago, a mysterious portal — the first Gate — connected our world to a dimension of monsters. Ordinary people awakened supernatural powers to fight the creatures pouring out of these dungeons. They became known as Hunters, ranked from E to S by the strength of their abilities. This is the story of the weakest among them."
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "no": "01",
+      "title": "The Weakest Hunter",
+      "color": "#38BDF8",
+      "summary": "Sung Jin-Woo, an E-rank hunter mocked as 'the world's weakest,' risks his life in low-rank dungeons to pay for his mother's hospital bills. Every raid could be his last.",
+      "detail": "Barely stronger than an ordinary human, Jin-Woo clings to hunting because it is the only work that pays enough to keep his mother alive and his sister in school. His peers pity him. His enemies barely notice him. But he refuses to quit.",
+      "image": "/images/characters/sung-jin-woo.jpg"
+    },
+    {
+      "id": "ch2",
+      "no": "02",
+      "title": "The Double Dungeon",
+      "color": "#3B82F6",
+      "summary": "A routine D-rank raid hides a lethal secret: a second dungeon guarded by stone statues of God. Riddles turn to slaughter, and Jin-Woo chooses to die protecting the others.",
+      "detail": "Trapped before a temple of murderous statues, the party is decimated by an impossible test of commandments. Jin-Woo throws himself into death so the survivors can escape — and in his final moment, a blue screen appears before his eyes.",
+      "image": "/images/gallery/double-dungeon.jpg"
+    },
+    {
+      "id": "ch3",
+      "no": "03",
+      "title": "The System",
+      "color": "#06B6D4",
+      "summary": "Jin-Woo awakens as the sole 'Player' of a game-like System that grants daily quests, stats, and levels. For the first time in his life, he can grow stronger.",
+      "detail": "The System issues punishing daily quests and drags him into deadly instant dungeons. Pain becomes progress. Death becomes data. Slowly, secretly, the weakest hunter begins to level up without limit.",
+      "image": "/images/gallery/system.jpg"
+    },
+    {
+      "id": "ch4",
+      "no": "04",
+      "title": "Reawakening",
+      "color": "#7C3AED",
+      "summary": "Cleared as a re-awakened hunter, Jin-Woo hides his true power while climbing through ever more dangerous gates, harvesting strength from every kill.",
+      "detail": "To the world he is still low-rank. In truth he is becoming something no ranking system can measure. He tests his limits against instant dungeons and giants, unlocking the class that will define him.",
+      "image": "/images/gallery/awakening.jpg"
+    },
+    {
+      "id": "ch5",
+      "no": "05",
+      "title": "The Shadow Sovereign",
+      "color": "#7C3AED",
+      "summary": "Jin-Woo unlocks the Shadow Monarch's power — extracting the dead as loyal soldiers. Igris kneels. An army is born.",
+      "detail": "The System reveals its true nature: a job change to Necromancer, then Shadow Monarch. Now every fallen enemy is a potential recruit. Igris, Iron, Tank and countless others rise to serve their King.",
+      "image": "/images/gallery/shadow-monarch.jpg"
+    },
+    {
+      "id": "ch6",
+      "no": "06",
+      "title": "Jeju Island",
+      "color": "#3B82F6",
+      "summary": "The nation's S-ranks storm the ant-infested island of Jeju. When they fall, Jin-Woo faces the monstrous Ant King alone — and claims Beru.",
+      "detail": "The deadliest domestic raid in history becomes a graveyard. Where others break, Jin-Woo prevails, extracting the Ant King himself and cementing his place among the strongest beings on Earth.",
+      "image": "/images/gallery/jeju.jpg"
+    },
+    {
+      "id": "ch7",
+      "no": "07",
+      "title": "The Monarchs' War",
+      "color": "#1E3A8A",
+      "summary": "The nine Monarchs move against humanity. Ashborn's legacy awakens fully within Jin-Woo as he prepares to face Antares, the King of Destruction.",
+      "detail": "The true enemy reveals itself. To protect everyone he loves, the Shadow Monarch must lead his army against the Rulers' ancient foes — and pay a price that reaches beyond time itself.",
+      "image": "/images/gallery/antares.jpg"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  { "id": "g1", "title": "Awakening", "category": "Key Art", "src": "/images/gallery/awakening.jpg", "w": 3, "h": 4, "color": "#7C3AED" },
+  { "id": "g2", "title": "The Shadow Monarch", "category": "Character", "src": "/images/gallery/shadow-monarch.jpg", "w": 4, "h": 3, "color": "#3B82F6" },
+  { "id": "g3", "title": "Igris Kneels", "category": "Shadow", "src": "/images/gallery/igris.jpg", "w": 3, "h": 4, "color": "#38BDF8" },
+  { "id": "g4", "title": "Jeju Island", "category": "Scene", "src": "/images/gallery/jeju.jpg", "w": 4, "h": 3, "color": "#1E3A8A" },
+  { "id": "g5", "title": "Cha Hae-In", "category": "Character", "src": "/images/gallery/cha-hae-in.jpg", "w": 3, "h": 4, "color": "#38BDF8" },
+  { "id": "g6", "title": "The Red Gate", "category": "Scene", "src": "/images/gallery/red-gate.jpg", "w": 4, "h": 3, "color": "#06B6D4" },
+  { "id": "g7", "title": "Beru", "category": "Shadow", "src": "/images/gallery/beru.jpg", "w": 3, "h": 4, "color": "#7C3AED" },
+  { "id": "g8", "title": "The Army Rises", "category": "Key Art", "src": "/images/gallery/army.jpg", "w": 4, "h": 3, "color": "#7C3AED" },
+  { "id": "g9", "title": "Antares", "category": "Monarch", "src": "/images/gallery/antares.jpg", "w": 3, "h": 4, "color": "#3B82F6" },
+  { "id": "g10", "title": "The System", "category": "UI", "src": "/images/gallery/system.jpg", "w": 4, "h": 3, "color": "#38BDF8" },
+  { "id": "g11", "title": "Double Dungeon", "category": "Scene", "src": "/images/gallery/double-dungeon.jpg", "w": 3, "h": 4, "color": "#1E3A8A" },
+  { "id": "g12", "title": "Sovereign of Shadows", "category": "Key Art", "src": "/images/gallery/sovereign.jpg", "w": 4, "h": 3, "color": "#7C3AED" }
+]

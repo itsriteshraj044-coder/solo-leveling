@@ -1,0 +1,6 @@
+[
+  { "id": "tr1", "title": "Solo Leveling — Official Trailer", "duration": "0:45", "youtubeId": "YvGSK8mIlt8", "poster": "/images/trailers/teaser.jpg", "description": "The first look at the anime adaptation of the global phenomenon Solo Leveling.", "featured": true },
+  { "id": "tr2", "title": "Solo Leveling — Official Trailer 4", "duration": "1:58", "youtubeId": "HkIKAnwLZCw", "poster": "/images/trailers/main.jpg", "description": "Sung Jin-Woo's rise from the world's weakest hunter to the Shadow Monarch.", "featured": false },
+  { "id": "tr3", "title": "Solo Leveling: ReAwakening — Season 2 Trailer", "duration": "2:10", "youtubeId": "BIBXA1Tpp8U", "poster": "/images/trailers/s2.jpg", "description": "The Shadow Army marches. Jeju Island awaits.", "featured": false },
+  { "id": "tr4", "title": "Character Spotlight — Cha Hae-In", "duration": "1:12", "youtubeId": "HkIKAnwLZCw", "poster": "/images/trailers/cha.jpg", "description": "Korea's strongest female hunter takes the stage.", "featured": false }
+]

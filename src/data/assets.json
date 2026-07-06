@@ -1,0 +1,24 @@
+{
+  "note": "Maps every visual asset to the page/component that consumes it. Copyrighted Solo Leveling art is NOT bundled — replace the placeholder paths below with your own licensed media (see public/ASSETS.md). Suggested legal sources: Pexels, Pixabay, Unsplash, Coverr, Mixkit, Wikimedia Commons.",
+  "images": [
+    { "path": "/images/characters/sung-jin-woo.jpg", "usedBy": ["HomeHero", "Characters", "CharacterDetail"], "role": "Sung Jin-Woo full render", "placeholderColor": "#7C3AED" },
+    { "path": "/images/characters/cha-hae-in.jpg", "usedBy": ["Characters", "CharacterDetail"], "role": "Cha Hae-In render", "placeholderColor": "#38BDF8" },
+    { "path": "/images/characters/go-gun-hee.jpg", "usedBy": ["Characters", "CharacterDetail"], "role": "Go Gun-Hee render", "placeholderColor": "#3B82F6" },
+    { "path": "/images/shadows/igris.jpg", "usedBy": ["ShadowArmy"], "role": "Igris shadow soldier", "placeholderColor": "#3B82F6" },
+    { "path": "/images/shadows/beru.jpg", "usedBy": ["ShadowArmy"], "role": "Beru ant king", "placeholderColor": "#7C3AED" },
+    { "path": "/images/monarchs/antares.jpg", "usedBy": ["Monarchs"], "role": "Antares monarch of destruction", "placeholderColor": "#3B82F6" },
+    { "path": "/images/gallery/*.jpg", "usedBy": ["Gallery"], "role": "Key art gallery", "placeholderColor": "#7C3AED" },
+    { "path": "/backgrounds/og-cover.jpg", "usedBy": ["SEO", "OpenGraph"], "role": "Social share cover", "placeholderColor": "#0A0A0A" }
+  ],
+  "videos": [
+    { "path": "/videos/hero.mp4", "usedBy": ["HomeHero"], "role": "Ambient background loop", "source": "Replace with a Coverr/Mixkit abstract energy loop" },
+    { "path": "/videos/portal.mp4", "usedBy": ["Story"], "role": "Portal ambience", "source": "Replace with a Pexels/Pixabay portal loop" }
+  ],
+  "fonts": [
+    { "family": "Bebas Neue", "source": "Google Fonts", "license": "OFL" },
+    { "family": "Orbitron", "source": "Google Fonts", "license": "OFL" },
+    { "family": "Inter", "source": "Google Fonts", "license": "OFL" },
+    { "family": "Sora", "source": "Google Fonts", "license": "OFL" },
+    { "family": "Space Grotesk", "source": "Google Fonts", "license": "OFL" }
+  ]
+}

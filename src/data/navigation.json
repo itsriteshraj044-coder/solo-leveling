@@ -1,0 +1,59 @@
+{
+  "primary": [
+    { "label": "Home", "to": "/" },
+    { "label": "Story", "to": "/story" },
+    { "label": "Characters", "to": "/characters" },
+    { "label": "Shadow Army", "to": "/shadow-army" },
+    { "label": "Monarchs", "to": "/monarchs" },
+    { "label": "Hunters", "to": "/hunters" },
+    { "label": "Guilds", "to": "/guilds" },
+    { "label": "Weapons", "to": "/weapons" },
+    { "label": "Skills", "to": "/skills" },
+    { "label": "Gates", "to": "/gates" },
+    { "label": "Timeline", "to": "/timeline" },
+    { "label": "Episodes", "to": "/episodes" },
+    { "label": "Gallery", "to": "/gallery" },
+    { "label": "Trailers", "to": "/trailers" },
+    { "label": "News", "to": "/news" },
+    { "label": "FAQ", "to": "/faq" },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "footer": [
+    {
+      "heading": "Explore",
+      "links": [
+        { "label": "Story", "to": "/story" },
+        { "label": "Characters", "to": "/characters" },
+        { "label": "Timeline", "to": "/timeline" },
+        { "label": "Gates", "to": "/gates" }
+      ]
+    },
+    {
+      "heading": "Power",
+      "links": [
+        { "label": "Shadow Army", "to": "/shadow-army" },
+        { "label": "Monarchs", "to": "/monarchs" },
+        { "label": "Weapons", "to": "/weapons" },
+        { "label": "Skills", "to": "/skills" }
+      ]
+    },
+    {
+      "heading": "World",
+      "links": [
+        { "label": "Hunters", "to": "/hunters" },
+        { "label": "Guilds", "to": "/guilds" },
+        { "label": "News", "to": "/news" },
+        { "label": "Gallery", "to": "/gallery" }
+      ]
+    },
+    {
+      "heading": "Watch",
+      "links": [
+        { "label": "Episodes", "to": "/episodes" },
+        { "label": "Trailers", "to": "/trailers" },
+        { "label": "FAQ", "to": "/faq" },
+        { "label": "Contact", "to": "/contact" }
+      ]
+    }
+  ]
+}

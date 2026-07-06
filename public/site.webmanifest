@@ -1,0 +1,12 @@
+{
+  "name": "Solo Leveling: ARISE",
+  "short_name": "SL: ARISE",
+  "description": "A cinematic WebGL tribute to Solo Leveling.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

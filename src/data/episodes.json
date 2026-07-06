@@ -1,0 +1,26 @@
+{
+  "seasons": [
+    {
+      "id": "s1",
+      "label": "Season 1",
+      "episodes": [
+        { "id": "s1e1", "no": 1, "title": "I'm Used to It", "runtime": "24m", "synopsis": "Sung Jin-Woo, the world's weakest hunter, joins a low-rank raid to pay his mother's medical bills — and discovers a hidden double dungeon.", "thumb": "/images/episodes/s1e1.jpg" },
+        { "id": "s1e2", "no": 2, "title": "If I Had One More Chance", "runtime": "24m", "synopsis": "Facing certain death before the Statues of God, Jin-Woo makes a fatal choice — and wakes to a mysterious System only he can see.", "thumb": "/images/episodes/s1e2.jpg" },
+        { "id": "s1e3", "no": 3, "title": "It's Like a Game", "runtime": "24m", "synopsis": "Jin-Woo learns to use the System's daily quests and penalty zones, pushing his body far beyond its old limits.", "thumb": "/images/episodes/s1e3.jpg" },
+        { "id": "s1e4", "no": 4, "title": "I've Gotta Get Stronger", "runtime": "24m", "synopsis": "A brutal instant dungeon forces Jin-Woo to fight for survival and claim his first real reward.", "thumb": "/images/episodes/s1e4.jpg" },
+        { "id": "s1e5", "no": 5, "title": "A Pretty Good Deal", "runtime": "24m", "synopsis": "Jin-Woo tests his growing strength against a giant, and a partnership with Yoo Jin-Ho begins.", "thumb": "/images/episodes/s1e5.jpg" },
+        { "id": "s1e6", "no": 6, "title": "The Real Hunt Begins", "runtime": "24m", "synopsis": "Now re-evaluated, Jin-Woo steps into deadlier gates and edges closer to the secret of his class.", "thumb": "/images/episodes/s1e6.jpg" }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Season 2 — Arise from the Shadow",
+      "episodes": [
+        { "id": "s2e1", "no": 1, "title": "It's Not a Dream", "runtime": "24m", "synopsis": "Jin-Woo returns to the world of hunters with the power of the Shadow Monarch stirring within him.", "thumb": "/images/episodes/s2e1.jpg" },
+        { "id": "s2e2", "no": 2, "title": "The Red Gate", "runtime": "24m", "synopsis": "A raid party is trapped inside an unstable Red Gate where the cold — and the ice elves — threaten to end them all.", "thumb": "/images/episodes/s2e2.jpg" },
+        { "id": "s2e3", "no": 3, "title": "Arise", "runtime": "24m", "synopsis": "Cornered, Jin-Woo unleashes his shadows for the first time in open battle. Igris answers the call.", "thumb": "/images/episodes/s2e3.jpg" },
+        { "id": "s2e4", "no": 4, "title": "Jeju Island", "runtime": "24m", "synopsis": "Korea's greatest hunters mount an assault on the ant-infested island — and pay a terrible price.", "thumb": "/images/episodes/s2e4.jpg" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Solo Leveling: ARISE",
+  "shortTitle": "SL: ARISE",
+  "tagline": "The Weakest Hunter Becomes the Shadow Monarch",
+  "description": "A cinematic WebGL tribute to Solo Leveling — follow Sung Jin-Woo from the world's weakest E-rank hunter to the sovereign Shadow Monarch. Command the Shadow Army. Face the Monarchs. Level up.",
+  "author": "Fan Experience",
+  "url": "https://solo-leveling-arise.example.com",
+  "email": "arise@example.com",
+  "hero": {
+    "kicker": "System Awakened",
+    "titleLines": ["SOLO", "LEVELING"],
+    "subtitle": "Only I level up.",
+    "paragraph": "Ten years ago the Gates appeared and the awakened rose to fight the monsters within. Sung Jin-Woo was the weakest of them all — until the System chose him. Descend into the dungeon and command an army of shadows.",
+    "primaryCta": { "label": "Enter the Gate", "to": "/story" },
+    "secondaryCta": { "label": "Meet the Hunters", "to": "/characters" }
+  },
+  "disclaimer": "This is a non-commercial fan project built for personal learning and portfolio demonstration. Solo Leveling (나 혼자만 레벨업) and all related characters, names, and imagery are the property of Chugong, D&C Media, REDICE Studio, and their licensors. No copyright infringement intended. Character art and media are represented here by generated placeholders — see /public/ASSETS.md to swap in licensed media.",
+  "social": [
+    { "label": "YouTube", "icon": "FaYoutube", "href": "https://www.youtube.com/results?search_query=solo+leveling+trailer" },
+    { "label": "Instagram", "icon": "FaInstagram", "href": "https://www.instagram.com/" },
+    { "label": "X", "icon": "FaXTwitter", "href": "https://x.com/" },
+    { "label": "Discord", "icon": "FaDiscord", "href": "https://discord.com/" },
+    { "label": "TikTok", "icon": "FaTiktok", "href": "https://www.tiktok.com/" }
+  ],
+  "stats": [
+    { "label": "Gates Cleared", "value": 9821, "suffix": "+" },
+    { "label": "Shadows Extracted", "value": 108, "suffix": "" },
+    { "label": "S-Rank Hunters", "value": 27, "suffix": "" },
+    { "label": "Monarchs", "value": 9, "suffix": "" }
+  ]
+}

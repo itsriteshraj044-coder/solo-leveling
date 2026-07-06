@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://solo-leveling-arise.example.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/story</loc><priority>0.9</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/characters</loc><priority>0.9</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/monarchs</loc><priority>0.8</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/hunters</loc><priority>0.8</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/guilds</loc><priority>0.7</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/shadow-army</loc><priority>0.8</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/weapons</loc><priority>0.7</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/skills</loc><priority>0.7</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/gates</loc><priority>0.7</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/timeline</loc><priority>0.7</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/episodes</loc><priority>0.7</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/gallery</loc><priority>0.6</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/trailers</loc><priority>0.6</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/news</loc><priority>0.6</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/faq</loc><priority>0.5</priority></url>
+  <url><loc>https://solo-leveling-arise.example.com/contact</loc><priority>0.5</priority></url>
+</urlset>

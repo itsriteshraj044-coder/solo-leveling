@@ -1,0 +1,10 @@
+[
+  { "id": "t1", "year": "10 Years Ago", "title": "The First Gate", "color": "#38BDF8", "description": "The first Gate appears and the awakening of Hunters begins worldwide. Society is reshaped around dungeons and monsters." },
+  { "id": "t2", "year": "Present Day", "title": "The Weakest Awakens", "color": "#3B82F6", "description": "Sung Jin-Woo, the world's weakest E-rank hunter, enters the Double Dungeon and gains the System after a near-fatal encounter." },
+  { "id": "t3", "year": "Weeks Later", "title": "Daily Quests", "color": "#06B6D4", "description": "Jin-Woo secretly grows through the System's brutal daily quests and instant dungeons, gaining stats no hunter can explain." },
+  { "id": "t4", "year": "Months Later", "title": "Job Change", "color": "#7C3AED", "description": "Jin-Woo unlocks the hidden Necromancer class and extracts his first high-grade shadow, Igris, forming the core of the Shadow Army." },
+  { "id": "t5", "year": "The Red Gate", "title": "Trapped in Ice", "color": "#38BDF8", "description": "A Red Gate imprisons a raid party in a frozen dungeon. Jin-Woo overcomes Baruka and the ice elves, tempering his power." },
+  { "id": "t6", "year": "The Jeju Raid", "title": "The Ant King Falls", "color": "#1E3A8A", "description": "Korea's S-ranks assault Jeju Island. Jin-Woo defeats and extracts the Ant King, Beru, in the deadliest raid yet." },
+  { "id": "t7", "year": "Rising Threat", "title": "The Monarchs Stir", "color": "#7C3AED", "description": "Signs of the nine Monarchs' invasion multiply. The Rulers' champion must rise to meet the coming war." },
+  { "id": "t8", "year": "The Final War", "title": "Shadow vs Destruction", "color": "#7C3AED", "description": "The Shadow Monarch leads his army against Antares, the Monarch of Destruction, in a battle to decide the fate of the world." }
+]

@@ -1,0 +1,10 @@
+[
+  { "id": "e-rank", "rank": "E", "name": "E-Rank Gate", "threat": "Minimal", "color": "#38BDF8", "boss": "Lesser goblins & slimes", "description": "The lowest-threat gates, cleared by rookie hunters. Dangerous only to the careless.", "clearRate": 99 },
+  { "id": "d-rank", "rank": "D", "name": "D-Rank Gate", "threat": "Low", "color": "#3B82F6", "boss": "Goblin chieftains", "description": "Entry-level commercial raids. The bread and butter of most working hunters.", "clearRate": 94 },
+  { "id": "c-rank", "rank": "C", "name": "C-Rank Gate", "threat": "Moderate", "color": "#06B6D4", "boss": "Ogres & trolls", "description": "Requires a coordinated party. Fatalities rise sharply for the unprepared.", "clearRate": 82 },
+  { "id": "b-rank", "rank": "B", "name": "B-Rank Gate", "threat": "High", "color": "#1E3A8A", "boss": "High orcs & shamans", "description": "Serious raids demanding experienced teams and healers.", "clearRate": 65 },
+  { "id": "a-rank", "rank": "A", "name": "A-Rank Gate", "threat": "Severe", "color": "#7C3AED", "boss": "Elite commanders", "description": "Only elite guilds attempt these. A single mistake can wipe a party.", "clearRate": 41 },
+  { "id": "s-rank", "rank": "S", "name": "S-Rank Gate", "threat": "Catastrophic", "color": "#7C3AED", "boss": "Ant King / Ice Monarch generals", "description": "National-crisis events requiring S-rank hunters. Jeju Island's ant gate cost dozens of lives.", "clearRate": 18 },
+  { "id": "red-gate", "rank": "Red", "name": "Red Gate", "threat": "Lethal Anomaly", "color": "#38BDF8", "boss": "Sealed variable", "description": "Rare, unstable gates that trap hunters inside until the dungeon is cleared. Time flows differently within.", "clearRate": 22 },
+  { "id": "double-dungeon", "rank": "???", "name": "The Double Dungeon", "threat": "Unknown", "color": "#7C3AED", "boss": "The Statues of God", "description": "The hidden dungeon-within-a-dungeon where Sung Jin-Woo nearly died — and where the System first awakened within him.", "clearRate": 1 }
+]
