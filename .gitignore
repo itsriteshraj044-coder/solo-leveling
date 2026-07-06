@@ -15,3 +15,6 @@ yarn-error.log*
 # downloaded assets (regenerate with npm run assets:pull)
 public/images/downloaded
 public/videos/downloaded
+
+# TS build cache
+*.tsbuildinfo
